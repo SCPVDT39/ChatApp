@@ -8,18 +8,18 @@ const { createClient } = require("@supabase/supabase-js");
 const supabaseUrl = process.env.SUPABASE_URL;
 const supabaseKey = process.env.SUPABASE_PUBLISHABLE_KEY;
 
-// 設定確認
+// 接続情報がない場合はSupabaseを無効化
 if (!supabaseUrl || !supabaseKey) {
-    throw new Error("Supabaseの接続情報が設定されていません。");
+    console.log("Supabase未接続：ローカルモードで起動します。");
+    module.exports = null;
+} else {
+    // Supabaseクライアント作成
+    const supabase = createClient(
+        supabaseUrl,
+        supabaseKey
+    );
+
+    console.log("Supabaseクライアントを初期化しました。");
+
+    module.exports = supabase;
 }
-
-// Supabaseクライアント作成
-const supabase = createClient(
-    supabaseUrl,
-    supabaseKey
-);
-
-console.log("Supabaseクライアントを初期化しました。");
-
-// 他のファイルから利用できるようにする
-module.exports = supabase;
