@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>設定 | ChatApp</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/settings.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>ChatApp</h1>
+        <a href="/">ホーム</a>
+    </header>
+
+    <main class="settings-section">
+
+        <h2>設定</h2>
+        <p>アカウントやアプリの設定を管理できます。</p>
+
+        <!-- アカウント設定 -->
+        <section class="settings-group">
+            <h3>アカウント</h3>
+
+            <div class="form-group">
+                <label for="displayName">ユーザー名</label>
+                <input type="text" id="displayName" maxlength="30">
+            </div>
+
+            <div class="form-group">
+                <label for="email">メールアドレス</label>
+                <input type="email" id="email" disabled>
+            </div>
+
+            <button id="saveAccountBtn">変更を保存</button>
+        </section>
+
+        <!-- アプリ設定 -->
+        <section class="settings-group">
+            <h3>アプリ設定</h3>
+
+            <div class="form-group">
+                <label for="themeSelect">テーマ</label>
+                <select id="themeSelect">
+                    <option value="light">ライトモード</option>
+                    <option value="dark">ダークモード</option>
+                    <option value="system">端末の設定に合わせる</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="notificationToggle">通知</label>
+                <select id="notificationToggle">
+                    <option value="enabled">有効</option>
+                    <option value="disabled">無効</option>
+                </select>
+            </div>
+
+            <button id="saveAppSettingsBtn">設定を保存</button>
+        </section>
+
+        <!-- アカウント操作 -->
+        <section class="settings-group account-actions">
+            <h3>アカウント操作</h3>
+
+            <button id="logoutBtn">ログアウト</button>
+        </section>
+
+    </main>
+
+    <script src="/js/settings.js"></script>
+
+</body>
+</html>

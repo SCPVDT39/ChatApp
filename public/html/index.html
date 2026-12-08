@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChatApp - Connect with Everyone</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="header-inner">
+
+            <a href="/" class="logo">
+                <span class="logo-icon">C</span>
+                <span>ChatApp</span>
+            </a>
+
+            <nav class="header-nav">
+                <a href="/html/login.html" class="login-link">ログイン</a>
+                <a href="/html/register.html" class="register-link">新規登録</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    YOUR SPACE, YOUR COMMUNITY
+                </div>
+
+                <h1>
+                    つながる場所を、<br>
+                    <span>もっと自由に。</span>
+                </h1>
+
+                <p class="hero-description">
+                    ChatAppは、誰でも自由にルームを作成し、<br class="pc-only">
+                    仲間とコミュニケーションを楽しめるチャットサービスです。
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button id="createRoomBtn" class="primary-button">
+                        ルームを作成
+                        <span>＋</span>
+                    </button>
+
+                    <button id="joinRoomBtn" class="secondary-button">
+                        ルームに参加
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+                <div class="hero-note">
+                    アカウントを作成して、ChatAppを始めよう。
+                </div>
+
+            </div>
+
+
+            <!-- Decoration -->
+            <div class="hero-decoration">
+
+                <div class="decoration-circle circle-one"></div>
+                <div class="decoration-circle circle-two"></div>
+
+                <div class="chat-card card-one">
+                    <div class="card-avatar avatar-blue">C</div>
+                    <div>
+                        <div class="card-name">ChatApp</div>
+                        <div class="card-text">新しい会話を始めよう。</div>
+                    </div>
+                </div>
+
+                <div class="chat-card card-two">
+                    <div class="card-avatar avatar-purple">M</div>
+                    <div>
+                        <div class="card-name">Members</div>
+                        <div class="card-text">みんなでつながる。</div>
+                    </div>
+                </div>
+
+                <div class="hero-symbol">C</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Quick Actions -->
+        <section class="quick-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">GET STARTED</span>
+                    <h2>何を始めますか？</h2>
+                </div>
+            </div>
+
+            <div class="action-grid">
+
+                <button class="action-card" id="createRoomCard">
+
+                    <div class="action-icon blue-icon">＋</div>
+
+                    <div class="action-text">
+                        <h3>ルームを作成</h3>
+                        <p>自分だけのチャットルームを作ろう。</p>
+                    </div>
+
+                    <span class="action-arrow">→</span>
+
+                </button>
+
+
+                <button class="action-card" id="joinRoomCard">
+
+                    <div class="action-icon purple-icon">↗</div>
+
+                    <div class="action-text">
+                        <h3>ルームに参加</h3>
+                        <p>招待コードを使ってルームに参加しよう。</p>
+                    </div>
+
+                    <span class="action-arrow">→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent Rooms -->
+        <section class="recent-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">YOUR COMMUNITY</span>
+                    <h2>最近のルーム</h2>
+                </div>
+
+                <span class="coming-soon">COMING SOON</span>
+
+            </div>
+
+            <div class="empty-room">
+
+                <div class="empty-icon">✉</div>
+
+                <h3>まだルームがありません</h3>
+
+                <p>
+                    ルームを作成するか、招待コードを使って<br>
+                    新しいコミュニティに参加してみましょう。
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Information -->
+        <section class="information-section">
+
+            <div class="information-content">
+
+                <div class="information-icon">i</div>
+
+                <div>
+                    <h3>ChatAppへようこそ</h3>
+                    <p>
+                        ChatAppは現在開発中です。<br class="mobile-only">
+                        これから便利な機能を追加していきます。
+                    </p>
+                </div>
+
+            </div>
+
+            <span class="information-status">DEVELOPING</span>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a href="/" class="footer-logo">
+            <span class="logo-icon">C</span>
+            ChatApp
+        </a>
+
+        <p>© 2026 ChatApp. All rights reserved.</p>
+
+    </footer>
+
+
+    <script src="/js/main.js"></script>
+
+</body>
+</html>

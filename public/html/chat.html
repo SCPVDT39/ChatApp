@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>チャット | ChatApp</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/chat.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- ヘッダー -->
+        <header class="chat-header">
+            <div class="chat-room-info">
+                <a href="/" class="home-link">←</a>
+                <div>
+                    <h1 id="roomName">ルーム名</h1>
+                    <p id="memberCount">メンバー 1人</p>
+                </div>
+            </div>
+
+            <button id="menuBtn" class="menu-btn">☰</button>
+        </header>
+
+        <!-- チャット本体 -->
+        <main class="chat-main">
+
+            <!-- メッセージ表示欄 -->
+            <section class="message-area" id="messageArea">
+
+                <div class="message-date">
+                    <span>今日</span>
+                </div>
+
+                <div class="message received">
+                    <div class="message-user">ChatApp</div>
+                    <div class="message-content">
+                        チャットルームへようこそ！
+                    </div>
+                    <div class="message-time">09:00</div>
+                </div>
+
+            </section>
+
+            <!-- メンバー一覧 -->
+            <aside class="member-sidebar" id="memberSidebar">
+                <h2>メンバー一覧</h2>
+
+                <div id="memberList">
+                    <div class="member-item">
+                        <span class="member-status"></span>
+                        <span>自分</span>
+                    </div>
+                </div>
+            </aside>
+
+        </main>
+
+        <!-- メッセージ入力欄 -->
+        <footer class="chat-footer">
+
+            <button id="attachBtn" title="ファイル添付">＋</button>
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="メッセージを入力..."
+                maxlength="2000"
+            >
+
+            <button id="sendBtn">送信</button>
+
+        </footer>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/chat.js"></script>
+
+</body>
+</html>

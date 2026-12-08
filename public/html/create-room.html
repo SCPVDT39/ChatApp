@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ルームを作成 | ChatApp</title>
+
+    <link rel="stylesheet" href="/css/create-room.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="/" class="logo">
+            <span class="logo-icon">C</span>
+            <span>ChatApp</span>
+        </a>
+
+        <a href="/" class="back-link">ホームへ戻る</a>
+    </header>
+
+
+    <!-- Main -->
+    <main class="main-container">
+
+        <div class="page-heading">
+            <span class="eyebrow">CREATE YOUR ROOM</span>
+
+            <h1>新しいルームを作成</h1>
+
+            <p>
+                自分だけのコミュニティを作って、<br>
+                友達や仲間と会話を楽しもう。
+            </p>
+        </div>
+
+
+        <!-- Form -->
+        <form id="createRoomForm" class="form-card">
+
+            <section class="form-section">
+
+                <div class="section-heading">
+                    <span class="section-number">01</span>
+
+                    <div>
+                        <h2>基本情報</h2>
+                        <p>ルームの名前や説明を設定します。</p>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="roomName">
+                        ルーム名 <span class="required">必須</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="roomName"
+                        placeholder="例：ゲーム好きの集まり"
+                        maxlength="40"
+                        required
+                    >
+
+                    <div class="input-footer">
+                        <span>40文字以内</span>
+                        <span id="roomNameCount">0 / 40</span>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="roomDescription">
+                        ルームの説明
+                        <span class="optional">任意</span>
+                    </label>
+
+                    <textarea
+                        id="roomDescription"
+                        placeholder="どんなルームなのか紹介してみましょう。"
+                        maxlength="200"
+                        rows="4"
+                    ></textarea>
+
+                    <div class="input-footer">
+                        <span>200文字以内</span>
+                        <span id="descriptionCount">0 / 200</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <div class="divider"></div>
+
+
+            <!-- Visibility -->
+            <section class="form-section">
+
+                <div class="section-heading">
+                    <span class="section-number">02</span>
+
+                    <div>
+                        <h2>公開設定</h2>
+                        <p>ルームを誰が見つけられるか設定します。</p>
+                    </div>
+                </div>
+
+
+                <div class="radio-options">
+
+                    <label class="radio-card">
+                        <input
+                            type="radio"
+                            name="roomVisibility"
+                            value="public"
+                            checked
+                        >
+
+                        <span class="radio-content">
+                            <span class="option-icon">🌐</span>
+
+                            <span>
+                                <strong>公開ルーム</strong>
+                                <small>検索結果に表示され、誰でも見つけられます。</small>
+                            </span>
+                        </span>
+
+                    </label>
+
+
+                    <label class="radio-card">
+                        <input
+                            type="radio"
+                            name="roomVisibility"
+                            value="private"
+                        >
+
+                        <span class="radio-content">
+                            <span class="option-icon">🔒</span>
+
+                            <span>
+                                <strong>非公開ルーム</strong>
+                                <small>招待された人だけが参加できます。</small>
+                            </span>
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </section>
+
+
+            <div class="divider"></div>
+
+
+            <!-- Join Settings -->
+            <section class="form-section">
+
+                <div class="section-heading">
+                    <span class="section-number">03</span>
+
+                    <div>
+                        <h2>参加設定</h2>
+                        <p>参加申請をどのように扱うか設定します。</p>
+                    </div>
+                </div>
+
+
+                <div class="radio-options">
+
+                    <label class="radio-card">
+                        <input
+                            type="radio"
+                            name="joinMethod"
+                            value="free"
+                            checked
+                        >
+
+                        <span class="radio-content">
+                            <span class="option-icon">⚡</span>
+
+                            <span>
+                                <strong>自由参加</strong>
+                                <small>参加申請後、すぐにルームへ参加できます。</small>
+                            </span>
+                        </span>
+
+                    </label>
+
+
+                    <label class="radio-card">
+                        <input
+                            type="radio"
+                            name="joinMethod"
+                            value="approval"
+                        >
+
+                        <span class="radio-content">
+                            <span class="option-icon">🛡️</span>
+
+                            <span>
+                                <strong>承認制</strong>
+                                <small>管理者が承認すると参加できます。</small>
+                            </span>
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </section>
+
+
+            <div class="divider"></div>
+
+
+            <!-- Retention -->
+            <section class="form-section">
+
+                <div class="section-heading">
+                    <span class="section-number">04</span>
+
+                    <div>
+                        <h2>メッセージ保存期間</h2>
+                        <p>ルーム内のメッセージを保存する期間です。</p>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="retentionPeriod">保存期間</label>
+
+                    <select id="retentionPeriod">
+                        <option value="0">無期限</option>
+                        <option value="7">7日間</option>
+                        <option value="30" selected>30日間</option>
+                        <option value="90">90日間</option>
+                        <option value="180">180日間</option>
+                        <option value="365">365日間</option>
+                    </select>
+
+                    <p class="help-text">
+                        保存期間を過ぎたメッセージは、将来的に自動削除される設定です。
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- Error -->
+            <p id="errorMessage" class="error-message"></p>
+
+
+            <!-- Submit -->
+            <div class="form-actions">
+
+                <a href="/" class="cancel-button">
+                    キャンセル
+                </a>
+
+                <button type="submit" id="roomCreateConfirmBtn">
+                    ルームを作成
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </form>
+
+
+        <p class="bottom-note">
+            ルーム作成後も、一部の設定は変更できます。
+        </p>
+
+    </main>
+
+
+    <script src="/js/create-room.js"></script>
+
+</body>
+</html>

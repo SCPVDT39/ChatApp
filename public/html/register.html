@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新規登録 | ChatApp</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/register.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>ChatApp</h1>
+        <a href="/">ホーム</a>
+    </header>
+
+    <main class="register-section">
+
+        <h2>新規登録</h2>
+        <p>アカウントを作成してください。</p>
+
+        <form id="registerForm">
+
+            <div class="form-group">
+                <label for="displayName">ユーザー名</label>
+                <input
+                    type="text"
+                    id="displayName"
+                    placeholder="ユーザー名を入力"
+                    maxlength="30"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">メールアドレス</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="example@email.com"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">パスワード</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="パスワードを入力"
+                    minlength="8"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">パスワード（確認）</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="もう一度入力"
+                    minlength="8"
+                    required
+                >
+            </div>
+
+            <button type="submit" id="registerBtn">
+                アカウントを作成
+            </button>
+
+        </form>
+
+        <p class="login-link">
+            すでにアカウントをお持ちの方は
+            <a href="/html/login.html">ログイン</a>
+        </p>
+
+    </main>
+
+    <script src="/js/register.js"></script>
+
+</body>
+</html>

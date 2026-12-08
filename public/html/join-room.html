@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ルームに参加 | ChatApp</title>
+
+    <link rel="stylesheet" href="/css/join-room.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="/" class="logo">
+            <span class="logo-icon">C</span>
+            <span>ChatApp</span>
+        </a>
+
+        <a href="/" class="back-link">ホームへ戻る</a>
+    </header>
+
+
+    <main class="main-container">
+
+        <div class="page-heading">
+            <span class="eyebrow">JOIN A ROOM</span>
+
+            <h1>ルームに参加</h1>
+
+            <p>
+                招待コードを入力するか、<br>
+                公開ルームから参加先を探しましょう。
+            </p>
+        </div>
+
+
+        <!-- Invite Code -->
+        <section class="content-card">
+
+            <div class="section-heading">
+                <span class="section-icon">✉️</span>
+
+                <div>
+                    <h2>招待コードで参加</h2>
+                    <p>招待されたルームのコードを入力してください。</p>
+                </div>
+            </div>
+
+
+            <form id="joinRoomForm">
+
+                <label for="inviteCode">招待コード</label>
+
+                <div class="code-input-area">
+
+                    <input
+                        type="text"
+                        id="inviteCode"
+                        placeholder="招待コードを入力"
+                        maxlength="40"
+                        autocomplete="off"
+                    >
+
+                    <button type="submit" id="joinConfirmBtn">
+                        検索
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+                <p id="errorMessage" class="error-message"></p>
+
+            </form>
+
+
+            <!-- Room Preview -->
+            <div id="roomPreview" class="room-preview">
+
+                <div class="preview-top">
+                    <span class="preview-label">ROOM FOUND</span>
+                    <span class="visibility-badge" id="previewVisibility"></span>
+                </div>
+
+                <h3 id="previewRoomName"></h3>
+
+                <p id="previewDescription"></p>
+
+                <div class="preview-info">
+                    <span id="previewJoinMethod"></span>
+                    <span id="previewRetention"></span>
+                </div>
+
+                <button id="previewJoinBtn" class="join-button">
+                    このルームに参加する
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Divider -->
+        <div class="or-divider">
+            <span>OR</span>
+        </div>
+
+
+        <!-- Public Rooms -->
+        <section class="content-card">
+
+            <div class="section-heading">
+                <span class="section-icon">🌐</span>
+
+                <div>
+                    <h2>公開ルームを探す</h2>
+                    <p>公開されているルームを検索できます。</p>
+                </div>
+            </div>
+
+
+            <div class="search-area">
+
+                <input
+                    type="text"
+                    id="roomSearch"
+                    placeholder="ルーム名で検索..."
+                >
+
+                <button id="roomSearchBtn">
+                    検索
+                </button>
+
+            </div>
+
+
+            <div id="publicRoomList" class="room-list">
+
+                <!-- JavaScriptで表示 -->
+
+            </div>
+
+            <p id="emptyMessage" class="empty-message">
+                公開ルームはまだありません。
+            </p>
+
+        </section>
+
+
+        <p class="bottom-note">
+            招待コードが分からない場合は、ルームの管理者に確認してください。
+        </p>
+
+    </main>
+
+
+    <script src="/js/join-room.js"></script>
+
+</body>
+</html>

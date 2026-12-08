@@ -1,0 +1,514 @@
+/* ==============================
+   Base
+============================== */
+
+:root {
+    --primary: #3978f6;
+    --primary-dark: #2862dc;
+
+    --background: #f5f7fb;
+    --white: #ffffff;
+
+    --text: #202b3c;
+    --text-light: #7d899b;
+
+    --border: #e6eaf1;
+    --danger: #e34d59;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+
+/* ==============================
+   Header
+============================== */
+
+.header {
+    height: 76px;
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--text);
+    text-decoration: none;
+
+    font-family: "Outfit", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    background: var(--primary);
+    border-radius: 11px;
+
+    font-size: 20px;
+}
+
+.back-link {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    color: var(--primary);
+}
+
+
+/* ==============================
+   Main
+============================== */
+
+.main-container {
+    width: min(760px, 90%);
+    margin: 60px auto 80px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.eyebrow {
+    color: var(--primary);
+
+    font-family: "Outfit", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.page-heading h1 {
+    margin-top: 12px;
+
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.page-heading p {
+    margin-top: 15px;
+
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ==============================
+   Content Card
+============================== */
+
+.content-card {
+    padding: 35px;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    box-shadow: 0 10px 40px rgba(30, 50, 90, 0.04);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    margin-bottom: 28px;
+}
+
+.section-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #edf3ff;
+    border-radius: 12px;
+
+    font-size: 19px;
+}
+
+.section-heading h2 {
+    font-size: 17px;
+}
+
+.section-heading p {
+    margin-top: 5px;
+
+    color: var(--text-light);
+    font-size: 11px;
+}
+
+
+/* ==============================
+   Input
+============================== */
+
+#joinRoomForm label {
+    display: block;
+    margin-bottom: 10px;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.code-input-area,
+.search-area {
+    display: flex;
+    gap: 10px;
+}
+
+.code-input-area input,
+.search-area input {
+    min-width: 0;
+    flex: 1;
+
+    padding: 14px 15px;
+
+    background: #fafbfd;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+}
+
+.code-input-area input:focus,
+.search-area input:focus {
+    border-color: var(--primary);
+    background: white;
+
+    box-shadow: 0 0 0 3px rgba(57, 120, 246, 0.1);
+}
+
+.code-input-area button,
+.search-area button {
+    padding: 0 22px;
+
+    color: white;
+    background: var(--primary);
+    border: none;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.code-input-area button:hover,
+.search-area button:hover {
+    background: var(--primary-dark);
+}
+
+.code-input-area button span {
+    margin-left: 8px;
+    font-size: 17px;
+}
+
+
+/* ==============================
+   Error
+============================== */
+
+.error-message {
+    display: none;
+    margin-top: 12px;
+
+    color: var(--danger);
+    font-size: 12px;
+}
+
+
+/* ==============================
+   Room Preview
+============================== */
+
+.room-preview {
+    display: none;
+    margin-top: 25px;
+    padding: 22px;
+
+    background: #f4f7ff;
+    border: 1px solid #dce7ff;
+    border-radius: 14px;
+}
+
+.preview-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.preview-label {
+    color: var(--primary);
+
+    font-family: "Outfit", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.visibility-badge {
+    padding: 5px 9px;
+
+    color: var(--primary);
+    background: white;
+    border-radius: 6px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.room-preview h3 {
+    margin-top: 17px;
+    font-size: 18px;
+}
+
+.room-preview > p {
+    margin-top: 9px;
+
+    color: var(--text-light);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.preview-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-top: 18px;
+
+    color: var(--text-light);
+    font-size: 11px;
+}
+
+.join-button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+
+    color: white;
+    background: var(--primary);
+    border: none;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.join-button:hover {
+    background: var(--primary-dark);
+}
+
+
+/* ==============================
+   Divider
+============================== */
+
+.or-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin: 28px 0;
+
+    color: #a4adbb;
+    font-family: "Outfit", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.or-divider::before,
+.or-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+
+/* ==============================
+   Public Room List
+============================== */
+
+.room-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-top: 22px;
+}
+
+.room-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    padding: 17px;
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    transition: 0.2s;
+}
+
+.room-item:hover {
+    border-color: #b6cbff;
+    background: #fafcff;
+}
+
+.room-item h3 {
+    font-size: 13px;
+}
+
+.room-item p {
+    margin-top: 5px;
+
+    color: var(--text-light);
+    font-size: 10px;
+}
+
+.room-item button {
+    flex-shrink: 0;
+    padding: 9px 14px;
+
+    color: var(--primary);
+    background: #edf3ff;
+    border: none;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.room-item button:hover {
+    background: #dce8ff;
+}
+
+.empty-message {
+    margin-top: 25px;
+
+    color: var(--text-light);
+    text-align: center;
+
+    font-size: 12px;
+}
+
+
+/* ==============================
+   Bottom Note
+============================== */
+
+.bottom-note {
+    margin-top: 25px;
+
+    color: var(--text-light);
+    text-align: center;
+
+    font-size: 11px;
+}
+
+
+/* ==============================
+   Mobile
+============================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        height: 65px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .main-container {
+        width: 92%;
+        margin: 40px auto 60px;
+    }
+
+    .page-heading h1 {
+        font-size: 24px;
+    }
+
+    .page-heading p {
+        font-size: 12px;
+    }
+
+    .content-card {
+        padding: 24px 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 15px;
+    }
+
+    .section-heading p {
+        font-size: 10px;
+    }
+
+    .code-input-area {
+        flex-direction: column;
+    }
+
+    .code-input-area button {
+        min-height: 45px;
+    }
+
+    .room-item {
+        align-items: flex-start;
+    }
+
+    .room-item button {
+        padding: 9px 10px;
+    }
+
+}
